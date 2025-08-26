@@ -2,7 +2,7 @@
 
 // Datos de los signos zodiacales con rasgos y frases motivacionales
 const zodiacSigns = [
-  { name: "Aries", start: "03-21", end: "04-19", traits: "Valiente, enérgico, entusiasta", phrase: "¡Hoy es un gran día para comenzar algo nuevo!" },
+  { name: "Aries", start: "03-21", end: "04-19", traits: "Aries, tú eres pura energía y fuego, el líder nato que no necesita que nadie le diga qué hacer.Siempre estás buscando aventuras, como si la vida fuera un videojuego de nivel infinito.Valiente hasta el exceso, a veces hasta pareces que no conoces la palabra “miedo”.Pero sí, admitámoslo, a veces eres un poquito impaciente… y un poquito mandón.Nunca te detienes, incluso cuando deberías… y eso hace que todos nos riamos de tus locuras.Tienes un corazón enorme, siempre quieres ayudar, aunque tu forma de hacerlo sea dramáticamente exagerada.Si alguien se atreve a competir contigo, mejor que se prepare: ¡Aries nunca juega en modo fácil!En resumen: eres fuego puro, risa garantizada y un héroe de tus propias aventuras… aunque a veces olvides ponerte los zapatos antes de salir.", phrase: "¡Hoy es un gran día para comenzar algo nuevo!" },
   { name: "Tauro", start: "04-20", end: "05-20", traits: "Paciente, confiable, determinado", phrase: "La constancia trae grandes recompensas." },
   { name: "Géminis", start: "05-21", end: "06-20", traits: "Versátil, curioso, comunicativo", phrase: "Explora nuevas ideas y comparte tu conocimiento." },
   { name: "Cáncer", start: "06-21", end: "07-22", traits: "Emocional, protector, intuitivo", phrase: "Confía en tu intuición, te guiará bien." },
